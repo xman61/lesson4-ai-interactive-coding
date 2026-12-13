@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第四课《AI 从 0 学会互动编程》14 页精简版 · 本机审阅</title>
+  <link rel="stylesheet" href="./review.css">
+  <script src="./review.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="heading">
+      <p>广微云 · 教师培训 · 第四课 · 14 页精简版</p>
+      <h1>AI 从 0 学会互动编程</h1>
+    </div>
+    <a class="standalone" href="./course.html" id="standalone" target="_blank" rel="noopener noreferrer">独立播放 ↗</a>
+  </header>
+  <main class="workspace">
+    <section class="viewer" aria-label="第四课课件">
+      <div class="screen-fit">
+        <div class="screen">
+          <iframe id="course" title="AI 从 0 学会互动编程精简版课件" allow="camera; microphone; autoplay; fullscreen; accelerometer; gyroscope" allowfullscreen></iframe>
+          <p class="loading" id="course-message" role="status">正在载入课件…</p>
+        </div>
+      </div>
+      <nav class="navigation" aria-label="审阅翻页">
+        <button id="prev-page" type="button" disabled>← 上一页</button>
+        <form id="page-form">
+          <label for="page-number">页码</label>
+          <input id="page-number" type="number" min="1" max="14" value="1" required disabled>
+          <span id="page-total">/ 14</span>
+          <button type="submit" id="jump-page" disabled>跳转</button>
+        </form>
+        <button id="next-page" type="button" disabled>下一页 →</button>
+      </nav>
+    </section>
+    <aside class="sidebar" aria-label="审阅批注">
+      <header class="sidebar-heading">
+        <h2>审阅批注</h2>
+        <span id="annotated-count">0 页有批注</span>
+      </header>
+      <section class="page-notes" aria-label="当前页">
+        <p class="page-meta" id="page-meta">第 01 页 / 14</p>
+        <h3 id="slide-title">AI 从 0 学会互动编程</h3>
+        <button class="action primary" id="toggle-page" type="button" aria-expanded="false" aria-controls="page-editor">调整</button>
+        <div class="editor" id="page-editor" hidden>
+          <label for="page-note">当前页调整意见</label>
+          <textarea id="page-note" maxlength="20000" placeholder="写下这一页需要调整的地方…" disabled></textarea>
+          <p class="save-status" id="page-status" role="status"></p>
+        </div>
+      </section>
+      <section class="overall-notes" aria-label="整份课件">
+        <button class="action" id="toggle-overall" type="button" aria-expanded="false" aria-controls="overall-editor">整体调整</button>
+        <div class="editor" id="overall-editor" hidden>
+          <label for="overall-note">整份课件调整意见</label>
+          <textarea id="overall-note" maxlength="20000" placeholder="写下整份课件需要调整的地方…" disabled></textarea>
+          <p class="save-status" id="overall-status" role="status"></p>
+        </div>
+      </section>
+      <div class="connection" id="connection" role="status">
+        <p id="connection-message"></p>
+        <button id="retry-save" type="button" hidden>重试</button>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>
